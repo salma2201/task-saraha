@@ -1,0 +1,4 @@
+-- how to get data from two collection.
+-- how to add relations(ref).
+-- how to separate Db layer(intro to repository design pattern).
+-- itro to ODM >> (mongoose).
